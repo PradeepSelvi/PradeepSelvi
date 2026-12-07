@@ -117,14 +117,35 @@ philosophy: "Zero fluff. High throughput."
 
 ---
 
+## ⚡ Recent Public Activity
+
+<!-- RECENT_ACTIVITY:START -->
+- 🔀 Opened PR `#17` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-07)*
+- 🔨 Pushed **1 commit** to `feat/rv32imac-linux-gdb-cache` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-06)*
+- 🔨 Pushed **1 commit** to `main` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-04)*
+- 🔀 Opened PR `#16` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-06)*
+- 🔀 Opened PR `#15` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-06)*
+- 🔀 Opened PR `#14` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-06)*
+<!-- RECENT_ACTIVITY:END -->
+
+---
+
 ## 📊 GitHub Telemetry
 
 <div align="center">
   <a href="https://github.com/PradeepSelvi">
-    <img src="https://github-stats-extended.vercel.app/api?username=PradeepSelvi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Pradeep Kumar GitHub Stats" height="185" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=PradeepSelvi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=PradeepSelvi&show_icons=true&theme=default&hide_border=true&count_private=true" />
+      <img src="https://github-stats-extended.vercel.app/api?username=PradeepSelvi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Pradeep Kumar GitHub Stats" height="185" />
+    </picture>
   </a>
   <a href="https://github.com/PradeepSelvi">
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=PradeepSelvi&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" height="185" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=PradeepSelvi&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=PradeepSelvi&layout=compact&theme=default&hide_border=true&langs_count=8" />
+      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=PradeepSelvi&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" height="185" />
+    </picture>
   </a>
 </div>
 
@@ -132,8 +153,22 @@ philosophy: "Zero fluff. High throughput."
 
 <div align="center">
   <a href="https://github.com/PradeepSelvi">
-    <img src="https://streak-stats.demolab.com?user=PradeepSelvi&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=PradeepSelvi&theme=tokyonight&hide_border=true" />
+      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=PradeepSelvi&theme=default&hide_border=true" />
+      <img src="https://streak-stats.demolab.com?user=PradeepSelvi&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+    </picture>
   </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PradeepSelvi/PradeepSelvi/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PradeepSelvi/PradeepSelvi/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/PradeepSelvi/PradeepSelvi/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+  </picture>
 </div>
 
 ---
