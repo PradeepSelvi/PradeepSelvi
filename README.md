@@ -120,12 +120,12 @@ philosophy: "Zero fluff. High throughput."
 ## ⚡ Recent Public Activity
 
 <!-- RECENT_ACTIVITY:START -->
-- 🔀 Opened PR `#17` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-07)*
+- 🔨 Pushed **1 commit** to `main` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-07)*
+- 🔨 Pushed **1 commit** to `main` in [`PradeepSelvi/Nexa_Caller`](https://github.com/PradeepSelvi/Nexa_Caller) *(2026-12-07)*
+- 🔨 Pushed **1 commit** to `main` in [`PradeepSelvi/PradeepSelvi`](https://github.com/PradeepSelvi/PradeepSelvi) *(2026-12-07)*
 - 🔨 Pushed **1 commit** to `feat/rv32imac-linux-gdb-cache` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-06)*
-- 🔨 Pushed **1 commit** to `main` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-04)*
-- 🔀 Opened PR `#16` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-06)*
-- 🔀 Opened PR `#15` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-06)*
-- 🔀 Opened PR `#14` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-06)*
+- 🔀 Opened PR `#19` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-07)*
+- 🔀 Opened PR `#18` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-07)*
 <!-- RECENT_ACTIVITY:END -->
 
 ---
