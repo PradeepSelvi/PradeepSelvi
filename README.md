@@ -120,11 +120,11 @@ philosophy: "Zero fluff. High throughput."
 ## ⚡ Recent Public Activity
 
 <!-- RECENT_ACTIVITY:START -->
+- 🔨 Pushed **1 commit** to `feat/rv32imac-linux-gdb-cache` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-08)*
 - 🔀 Opened PR `#25` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-09)*
 - 🔀 Opened PR `#24` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-09)*
 - 🔀 Opened PR `#23` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-08)*
 - 🔀 Opened PR `#22` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-08)*
-- 🔨 Pushed **1 commit** to `feat/rv32imac-linux-gdb-cache` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-08)*
 - 🔀 Opened PR `#21` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-08)*
 <!-- RECENT_ACTIVITY:END -->
 
