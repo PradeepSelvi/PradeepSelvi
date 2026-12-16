@@ -120,12 +120,12 @@ philosophy: "Zero fluff. High throughput."
 ## ⚡ Recent Public Activity
 
 <!-- RECENT_ACTIVITY:START -->
+- 🔨 Pushed **1 commit** to `main` in [`PradeepSelvi/Crucible`](https://github.com/PradeepSelvi/Crucible) *(2026-12-16)*
+- 🚀 Published release `v0.1.0` in [`PradeepSelvi/Crucible`](https://github.com/PradeepSelvi/Crucible) *(2026-12-16)*
 - 🔨 Pushed **1 commit** to `main` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-13)*
 - 🔀 Opened PR `#28` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-13)*
 - 🔨 Pushed **1 commit** to `feat/rv32imac-linux-gdb-cache` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-12)*
 - 🔀 Opened PR `#27` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-13)*
-- 🔀 Opened PR `#26` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-12)*
-- 🔨 Pushed **1 commit** to `feat/rv32imac-linux-gdb-cache` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-09)*
 <!-- RECENT_ACTIVITY:END -->
 
 ---
