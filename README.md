@@ -120,8 +120,8 @@ philosophy: "Zero fluff. High throughput."
 ## ⚡ Recent Public Activity
 
 <!-- RECENT_ACTIVITY:START -->
-- 🌿 Created branch `fix/ci-macos-and-readme` in [`PradeepSelvi/Crucible`](https://github.com/PradeepSelvi/Crucible) *(2026-12-18)*
 - 🔨 Pushed **1 commit** to `main` in [`PradeepSelvi/Crucible`](https://github.com/PradeepSelvi/Crucible) *(2026-12-18)*
+- 🌿 Created branch `fix/ci-macos-and-readme` in [`PradeepSelvi/Crucible`](https://github.com/PradeepSelvi/Crucible) *(2026-12-18)*
 - 🔀 Opened PR `#1` in [`PradeepSelvi/Crucible`](https://github.com/PradeepSelvi/Crucible) *(2026-12-18)*
 - 🔨 Pushed **1 commit** to `main` in [`PradeepSelvi/Crucible`](https://github.com/PradeepSelvi/Crucible) *(2026-12-16)*
 - 🚀 Published release `v0.1.0` in [`PradeepSelvi/Crucible`](https://github.com/PradeepSelvi/Crucible) *(2026-12-16)*
