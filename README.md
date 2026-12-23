@@ -120,12 +120,12 @@ philosophy: "Zero fluff. High throughput."
 ## ⚡ Recent Public Activity
 
 <!-- RECENT_ACTIVITY:START -->
+- 🚀 Published release `v1.0.0` in [`PradeepSelvi/Black-Devin-`](https://github.com/PradeepSelvi/Black-Devin-) *(2026-12-23)*
 - 🔀 Opened PR `#31` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-21)*
 - 🔀 Opened PR `#30` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-21)*
 - 🔀 Opened PR `#29` in [`PradeepSelvi/ferris-v`](https://github.com/PradeepSelvi/ferris-v) *(2026-12-21)*
 - 🔨 Pushed **1 commit** to `main` in [`PradeepSelvi/Crucible`](https://github.com/PradeepSelvi/Crucible) *(2026-12-18)*
 - 🌿 Created branch `fix/ci-macos-and-readme` in [`PradeepSelvi/Crucible`](https://github.com/PradeepSelvi/Crucible) *(2026-12-18)*
-- 🔀 Opened PR `#1` in [`PradeepSelvi/Crucible`](https://github.com/PradeepSelvi/Crucible) *(2026-12-18)*
 <!-- RECENT_ACTIVITY:END -->
 
 ---
